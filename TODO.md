@@ -1,0 +1,5 @@
+- [ ] Fix index.html: Remove duplicate DOCTYPE and html tags for valid structure
+- [ ] Update Main.java to Spring Boot application class
+- [ ] Set OpenAI API key in application.properties
+- [ ] Run the backend server
+- [ ] Test KaifGPT chat in browser
