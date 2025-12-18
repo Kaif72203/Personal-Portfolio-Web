@@ -543,6 +543,99 @@
     0% { background-position: 0% 50% }
     100% { background-position: 100% 50% }
   }
+/* ===== MOBILE RESPONSIVE FIX ===== */
+@media (max-width: 768px) {
+
+  nav {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav ul li a {
+    font-size: 0.9rem;
+  }
+
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+    box-shadow: none;
+  }
+
+  .hero-text h2 {
+    font-size: 1.8rem;
+  }
+
+  .hero-image img {
+    width: 220px;
+    height: 220px;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+
+  .section {
+    padding: 40px 15px;
+  }
+
+  .projects {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .project-card {
+    width: 100%;
+  }
+
+  .skills-boxes {
+    justify-content: center;
+  }
+
+  .skill-pill {
+    font-size: 14px;
+    padding: 8px 14px;
+  }
+
+  .blog-container,
+  .testimonial-container,
+  .certifications-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .blog-card,
+  .testimonial-card,
+  .cert-card {
+    width: 90%;
+  }
+
+  #kaif-chat-box {
+    width: 90%;
+    right: 5%;
+  }
+
+  .toggle-mode {
+    top: 10px;
+    right: 10px;
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+}
+nav ul {
+  flex-wrap: wrap;
+}
+.project-gif {
+  max-width: 100%;
+  height: auto;
+}
 
 
   </style>
